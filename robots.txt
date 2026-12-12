@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quietmerge-studio.github.io/samples/sitemap.xml
