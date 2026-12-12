@@ -34,8 +34,8 @@ of what is added.
 
 8
 00:00:17,800 --> 00:00:21,600
-Biased or non-neutral
-sources
+Biased or
+non-neutral sources
 
 9
 00:00:21,600 --> 00:00:23,680

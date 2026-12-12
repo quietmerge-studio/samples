@@ -5,8 +5,8 @@ on the space station
 
 2
 00:00:02,140 --> 00:00:04,750
-and you have a cup of
-coffee in your hand.
+and you have a cup
+of coffee in your hand.
 
 3
 00:00:04,750 --> 00:00:06,200
@@ -28,36 +28,36 @@ the coffee would be
 very hard to control.
 
 7
-00:00:12,014 --> 00:00:14,200
+00:00:12,014 --> 00:00:13,900
 In fact, it probably
 wouldn't move.
 
 8
-00:00:14,200 --> 00:00:16,500
+00:00:14,600 --> 00:00:16,750
 You'd have to shake the
 cup towards your face
 
 9
-00:00:16,500 --> 00:00:18,800
+00:00:16,750 --> 00:00:18,350
 and hope that some of
 the hot liquid
 
 10
-00:00:18,800 --> 00:00:21,183
+00:00:18,350 --> 00:00:21,100
 breaks loose and floats
 towards your mouth.
 
 11
-00:00:21,183 --> 00:00:22,250
+00:00:21,100 --> 00:00:22,100
 On the bright side,
 
 12
-00:00:22,250 --> 00:00:23,750
+00:00:22,100 --> 00:00:23,550
 you will probably be
 wide awake
 
 13
-00:00:23,750 --> 00:00:25,050
+00:00:23,550 --> 00:00:25,050
 by the time
 the cup is empty.
 
