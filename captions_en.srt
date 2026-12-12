@@ -4,64 +4,60 @@ Let's suppose you are
 on the space station
 
 2
-00:00:02,140 --> 00:00:04,000
+00:00:02,140 --> 00:00:04,750
 and you have a cup of
 coffee in your hand.
 
 3
-00:00:04,750 --> 00:00:06,500
+00:00:04,750 --> 00:00:06,200
 The most natural thing
-would be to tip the
+would be
 
 4
-00:00:06,500 --> 00:00:07,991
-cup towards your lips.
+00:00:06,200 --> 00:00:07,991
+to tip the cup
+towards your lips.
 
 5
-00:00:07,991 --> 00:00:09,800
+00:00:07,991 --> 00:00:09,200
 But when you do,
-the coffee
 
 6
-00:00:09,800 --> 00:00:12,014
-would be very hard
-to control.
+00:00:09,200 --> 00:00:12,014
+the coffee would be
+very hard to control.
 
 7
-00:00:12,014 --> 00:00:14,500
+00:00:12,014 --> 00:00:14,200
 In fact, it probably
 wouldn't move.
 
 8
-00:00:14,500 --> 00:00:15,600
-You'd have to shake
+00:00:14,200 --> 00:00:16,500
+You'd have to shake the
+cup towards your face
 
 9
-00:00:15,600 --> 00:00:16,700
-the cup towards
-your face
+00:00:16,500 --> 00:00:18,800
+and hope that some of
+the hot liquid
 
 10
-00:00:16,700 --> 00:00:18,000
-and hope that some
-of the hot liquid
-
-11
-00:00:18,000 --> 00:00:21,183
+00:00:18,800 --> 00:00:21,183
 breaks loose and floats
 towards your mouth.
 
-12
-00:00:21,183 --> 00:00:22,200
+11
+00:00:21,183 --> 00:00:22,250
 On the bright side,
 
-13
-00:00:22,200 --> 00:00:23,600
+12
+00:00:22,250 --> 00:00:23,750
 you will probably be
 wide awake
 
-14
-00:00:23,600 --> 00:00:24,900
+13
+00:00:23,750 --> 00:00:25,050
 by the time
 the cup is empty.
 
