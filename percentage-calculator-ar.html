@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة النسبة المئوية: كم نسبة رقم من رقم؟ | Quietmerge</title>
+<meta name="description" content="حاسبة النسبة المئوية بالعربي: احسب كم يساوي 15% من مبلغ، وكم نسبة رقم من رقم آخر، ونسبة الزيادة أو النقص بين رقمين. تعمل في المتصفح بلا تسجيل.">
+<link rel="canonical" href="https://quietmerge-studio.github.io/samples/percentage-calculator-ar.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quietmerge">
+<meta property="og:title" content="حاسبة النسبة المئوية: كم نسبة رقم من رقم؟ | Quietmerge">
+<meta property="og:description" content="حاسبة النسبة المئوية بالعربي: احسب كم يساوي 15% من مبلغ، وكم نسبة رقم من رقم آخر، ونسبة الزيادة أو النقص بين رقمين. تعمل في المتصفح بلا تسجيل.">
+<meta property="og:url" content="https://quietmerge-studio.github.io/samples/percentage-calculator-ar.html">
+<meta property="og:image" content="https://quietmerge-studio.github.io/samples/budget-dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة النسبة المئوية", "url": "https://quietmerge-studio.github.io/samples/percentage-calculator-ar.html", "inLanguage": "ar", "description": "حاسبة النسبة المئوية بالعربي: احسب كم يساوي 15% من مبلغ، وكم نسبة رقم من رقم آخر، ونسبة الزيادة أو النقص بين رقمين. تعمل في المتصفح بلا تسجيل.", "publisher": {"@type": "Organization", "name": "Quietmerge"}, "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",sans-serif;background:#f6f7f9;color:#16202a;line-height:1.8}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}h1{font-size:1.6rem;line-height:1.5;margin:.4em 0}h2{font-size:1.15rem;margin-top:1.8em}
+.card{background:#fff;border:1px solid #dde2e8;border-radius:12px;padding:18px;margin:16px 0}
+label{display:block;font-weight:600;margin:12px 0 4px}input,select{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid #b9c2cc;border-radius:8px;background:#fff}
+.row{display:flex;gap:12px;flex-wrap:wrap}.row>div{flex:1 1 180px}
+table{width:100%;border-collapse:collapse;margin-top:14px}td{padding:9px 6px;border-bottom:1px solid #e6eaee}td:last-child{text-align:left;font-weight:700;direction:ltr}
+.big td{font-size:1.15rem;color:#0b5d4b}.note{font-size:.9rem;color:#52606d}.cta{background:#0b5d4b;color:#fff;border-radius:12px;padding:16px 18px;margin:22px 0}
+.cta a{color:#fff;font-weight:700}a{color:#0b5d4b}nav{font-size:.92rem;margin-bottom:6px}footer{font-size:.85rem;color:#52606d;margin-top:32px}</style>
+</head>
+<body><main>
+<nav><a href="tools-ar.html">كل الأدوات</a> · <a href="vat-calculator-ar.html">ضريبة القيمة المضافة</a> · <a href="salary-budget-calculator-ar.html">تقسيم الراتب</a> · <a href="savings-goal-calculator-ar.html">هدف الادخار</a> · <a href="percentage-calculator-ar.html">النسبة المئوية</a> · <a href="discount-calculator-ar.html">الخصم</a> · <a href="installment-calculator-ar.html">التقسيط</a></nav>
+<h1>حاسبة النسبة المئوية</h1>
+<p>ثلاث حاسبات في صفحة واحدة: كم تساوي نسبة من مبلغ، وكم نسبة رقم من رقم آخر، وكم نسبة التغيّر بين رقمين.</p>
+<div class="card"><h2 style="margin-top:0">1) كم يساوي ٪ من مبلغ؟</h2><div class="row"><div><label for="a1">النسبة %</label><input id="a1" type="number" inputmode="decimal" step="any" value="15"></div><div><label for="b1">من المبلغ</label><input id="b1" type="number" inputmode="decimal" step="any" value="2000"></div></div>
+<table><tr class="big"><td>الناتج</td><td id="o1"></td></tr></table>
+<h2>2) كم نسبة رقم من رقم آخر؟</h2><div class="row"><div><label for="a2">الرقم</label><input id="a2" type="number" inputmode="decimal" step="any" value="300"></div><div><label for="b2">من أصل</label><input id="b2" type="number" inputmode="decimal" step="any" value="1200"></div></div>
+<table><tr class="big"><td>النسبة</td><td id="o2"></td></tr></table>
+<h2>3) نسبة الزيادة أو النقص</h2><div class="row"><div><label for="a3">القيمة القديمة</label><input id="a3" type="number" inputmode="decimal" step="any" value="80"></div><div><label for="b3">القيمة الجديدة</label><input id="b3" type="number" inputmode="decimal" step="any" value="100"></div></div>
+<table><tr class="big"><td>نسبة التغيّر</td><td id="o3"></td></tr><tr><td>الفرق</td><td id="o4"></td></tr></table></div>
+<div class="cta">تتابع دخلك ومصروفاتك بالنسب؟ ملف Excel عربي مجاني لميزانية شهر واحد: <a href="https://quietmerge.gumroad.com/l/mizaniya-free?utm_source=site&utm_medium=tool&utm_campaign=percent">حمّله من هنا</a>. النسخة الكاملة لسنة كاملة: <a href="https://quietmerge.gumroad.com/l/mizaniya?utm_source=site&utm_medium=tool&utm_campaign=percent">ميزانية الأسرة (9 دولارات)</a>.</div>
+<h2>القواعد الثلاث</h2><p><b>نسبة من مبلغ:</b> الناتج = المبلغ × النسبة ÷ 100. مثال: 15% من 2,000 = 300.</p>
+<p><b>نسبة رقم من رقم:</b> النسبة = الرقم ÷ الأصل × 100. مثال: 300 من 1,200 = 25%.</p>
+<p><b>نسبة التغيّر:</b> (الجديد − القديم) ÷ القديم × 100. مثال: من 80 إلى 100 زيادة 25%، أما من 100 إلى 80 فنقص 20%. النسبة تُحسب دائمًا من القيمة القديمة، ولهذا لا يتساوى الرقمان.</p>
+<p>للخصومات على الأسعار استخدم <a href="discount-calculator-ar.html">حاسبة الخصم</a>، وللضريبة <a href="vat-calculator-ar.html">حاسبة ضريبة القيمة المضافة</a>.</p>
+<h2>أسئلة شائعة</h2><h3 style="font-size:1rem;margin-bottom:0">كيف أحسب 20% من مبلغ؟</h3><p style="margin-top:4px">اضرب المبلغ في 20 ثم اقسم على 100، أو اضربه في 0.2. مثال: 20% من 450 = 90.</p><h3 style="font-size:1rem;margin-bottom:0">كيف أعرف نسبة رقم من رقم؟</h3><p style="margin-top:4px">اقسم الرقم على الأصل واضرب الناتج في 100. مثال: 45 من 60 = 75%.</p><h3 style="font-size:1rem;margin-bottom:0">لماذا الزيادة من 80 إلى 100 = 25% والنقص من 100 إلى 80 = 20%؟</h3><p style="margin-top:4px">لأن نسبة التغيّر تُحسب من القيمة القديمة: الفرق 20 من أصل 80 يساوي 25%، و20 من أصل 100 يساوي 20%.</p>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كيف أحسب 20% من مبلغ؟", "acceptedAnswer": {"@type": "Answer", "text": "اضرب المبلغ في 20 ثم اقسم على 100، أو اضربه في 0.2. مثال: 20% من 450 = 90."}}, {"@type": "Question", "name": "كيف أعرف نسبة رقم من رقم؟", "acceptedAnswer": {"@type": "Answer", "text": "اقسم الرقم على الأصل واضرب الناتج في 100. مثال: 45 من 60 = 75%."}}, {"@type": "Question", "name": "لماذا الزيادة من 80 إلى 100 = 25% والنقص من 100 إلى 80 = 20%؟", "acceptedAnswer": {"@type": "Answer", "text": "لأن نسبة التغيّر تُحسب من القيمة القديمة: الفرق 20 من أصل 80 يساوي 25%، و20 من أصل 100 يساوي 20%."}}]}</script>
+<footer>الحساب يجري في متصفحك؛ لا نحفظ الأرقام التي تكتبها ولا نرسلها. أدوات مجانية من Quietmerge. <a href="index.html">الرئيسية</a></footer>
+</main>
+<script>function f(n){return isFinite(n)?n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'—'}function v(id){return parseFloat(document.getElementById(id).value)||0}function s(id,t){document.getElementById(id).textContent=t}function calc(){s('o1',f(v('a1')*v('b1')/100));var b2=v('b2');s('o2',b2?f(v('a2')/b2*100)+'%':'—');var a3=v('a3'),d=v('b3')-a3;s('o3',a3?(d>=0?'+':'')+f(d/Math.abs(a3)*100)+'%':'—');s('o4',f(d))}
+['a1','b1','a2','b2','a3','b3'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc();</script>
+</body></html>
