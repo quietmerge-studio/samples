@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>حاسبة هدف الادخار: كم أدّخر شهريًا لأصل إلى هدفي؟ | Quietmerge</title>
+<title>حاسبة هدف الادخار: كم أدّخر شهريًا لأصل إلى هدفي؟</title>
 <meta name="description" content="حاسبة هدف الادخار: اكتب المبلغ المطلوب وما ادخرته والمدة لتعرف القسط الشهري اللازم، أو اكتب ما تستطيع ادخاره لتعرف متى تصل. بلا فوائد وبلا تسجيل.">
 <link rel="canonical" href="https://quietmerge-studio.github.io/samples/savings-goal-calculator-ar.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Quietmerge">
-<meta property="og:title" content="حاسبة هدف الادخار: كم أدّخر شهريًا لأصل إلى هدفي؟ | Quietmerge">
+<meta property="og:title" content="حاسبة هدف الادخار: كم أدّخر شهريًا لأصل إلى هدفي؟">
 <meta property="og:description" content="حاسبة هدف الادخار: اكتب المبلغ المطلوب وما ادخرته والمدة لتعرف القسط الشهري اللازم، أو اكتب ما تستطيع ادخاره لتعرف متى تصل. بلا فوائد وبلا تسجيل.">
 <meta property="og:url" content="https://quietmerge-studio.github.io/samples/savings-goal-calculator-ar.html">
 <meta property="og:image" content="https://quietmerge-studio.github.io/samples/budget-dashboard.png">
@@ -34,6 +34,8 @@ table{width:100%;border-collapse:collapse;margin-top:14px}td{padding:9px 6px;bor
 <h2>كيف تُحسب؟</h2><p>المتبقي = مبلغ الهدف − المدّخر حاليًا. القسط الشهري = المتبقي ÷ عدد الأشهر. وعدد الأشهر بمبلغ ثابت = المتبقي ÷ المبلغ الشهري، مقرّبًا إلى الأعلى. الحساب بلا فوائد ولا عوائد: ما تدّخره هو ما تصل به.</p>
 <h2>ثلاث ملاحظات عملية</h2><p>اقتطع مبلغ الادخار يوم نزول الراتب لا آخر الشهر. اجعل لكل هدف اسمًا وموعدًا؛ الهدف المسمّى يصمد أكثر من «سأدّخر ما يتبقى». وإذا كان القسط اللازم أكبر مما تستطيع، مدّد المدة بدل أن تترك الهدف.</p>
 <p>لتعرف كم تستطيع ادخاره أصلًا، ابدأ من <a href="salary-budget-calculator-ar.html">حاسبة تقسيم الراتب</a>.</p>
+<h2>أسئلة شائعة</h2><h3 style="font-size:1rem;margin-bottom:0">كم أدّخر شهريًا لأجمع 3000 في سنة؟</h3><p style="margin-top:4px">3000 ÷ 12 = 250 شهريًا. وإذا كان معك 500 الآن فالمتبقي 2500، أي 208.33 شهريًا.</p><h3 style="font-size:1rem;margin-bottom:0">هل تحسب الحاسبة أرباحًا أو فوائد؟</h3><p style="margin-top:4px">لا. الحساب مبني على ما تدّخره فقط، دون أي عائد.</p><h3 style="font-size:1rem;margin-bottom:0">ما الأفضل: مدة أقصر أم مبلغ أقل؟</h3><p style="margin-top:4px">اختر مبلغًا تستطيع الالتزام به كل شهر دون انقطاع؛ هدف يتأخر شهرين أفضل من هدف يُترك في الشهر الثالث.</p>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كم أدّخر شهريًا لأجمع 3000 في سنة؟", "acceptedAnswer": {"@type": "Answer", "text": "3000 ÷ 12 = 250 شهريًا. وإذا كان معك 500 الآن فالمتبقي 2500، أي 208.33 شهريًا."}}, {"@type": "Question", "name": "هل تحسب الحاسبة أرباحًا أو فوائد؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. الحساب مبني على ما تدّخره فقط، دون أي عائد."}}, {"@type": "Question", "name": "ما الأفضل: مدة أقصر أم مبلغ أقل؟", "acceptedAnswer": {"@type": "Answer", "text": "اختر مبلغًا تستطيع الالتزام به كل شهر دون انقطاع؛ هدف يتأخر شهرين أفضل من هدف يُترك في الشهر الثالث."}}]}</script>
 <footer>الحساب يجري في متصفحك؛ لا نحفظ الأرقام التي تكتبها ولا نرسلها. أدوات مجانية من Quietmerge. <a href="index.html">الرئيسية</a></footer>
 </main>
 <script>function f(n){return isFinite(n)?n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'—'}function v(id){return parseFloat(document.getElementById(id).value)||0}function s(id,t){document.getElementById(id).textContent=t}function calc(){var rem=Math.max(v('g')-v('h'),0),n=Math.max(Math.round(v('n')),1),q=v('q');s('o1',f(rem));s('o2',f(rem/n));s('o3',f(rem/n*12/52));s('o4',q>0?String(Math.ceil(rem/q)):'—')}
