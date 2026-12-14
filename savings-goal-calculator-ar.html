@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة هدف الادخار: كم أدّخر شهريًا لأصل إلى هدفي؟ | Quietmerge</title>
+<meta name="description" content="حاسبة هدف الادخار: اكتب المبلغ المطلوب وما ادخرته والمدة لتعرف القسط الشهري اللازم، أو اكتب ما تستطيع ادخاره لتعرف متى تصل. بلا فوائد وبلا تسجيل.">
+<link rel="canonical" href="https://quietmerge-studio.github.io/samples/savings-goal-calculator-ar.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quietmerge">
+<meta property="og:title" content="حاسبة هدف الادخار: كم أدّخر شهريًا لأصل إلى هدفي؟ | Quietmerge">
+<meta property="og:description" content="حاسبة هدف الادخار: اكتب المبلغ المطلوب وما ادخرته والمدة لتعرف القسط الشهري اللازم، أو اكتب ما تستطيع ادخاره لتعرف متى تصل. بلا فوائد وبلا تسجيل.">
+<meta property="og:url" content="https://quietmerge-studio.github.io/samples/savings-goal-calculator-ar.html">
+<meta property="og:image" content="https://quietmerge-studio.github.io/samples/budget-dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة هدف الادخار", "url": "https://quietmerge-studio.github.io/samples/savings-goal-calculator-ar.html", "inLanguage": "ar", "description": "حاسبة هدف الادخار: اكتب المبلغ المطلوب وما ادخرته والمدة لتعرف القسط الشهري اللازم، أو اكتب ما تستطيع ادخاره لتعرف متى تصل. بلا فوائد وبلا تسجيل.", "publisher": {"@type": "Organization", "name": "Quietmerge"}, "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",sans-serif;background:#f6f7f9;color:#16202a;line-height:1.8}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}h1{font-size:1.6rem;line-height:1.5;margin:.4em 0}h2{font-size:1.15rem;margin-top:1.8em}
+.card{background:#fff;border:1px solid #dde2e8;border-radius:12px;padding:18px;margin:16px 0}
+label{display:block;font-weight:600;margin:12px 0 4px}input,select{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid #b9c2cc;border-radius:8px;background:#fff}
+.row{display:flex;gap:12px;flex-wrap:wrap}.row>div{flex:1 1 180px}
+table{width:100%;border-collapse:collapse;margin-top:14px}td{padding:9px 6px;border-bottom:1px solid #e6eaee}td:last-child{text-align:left;font-weight:700;direction:ltr}
+.big td{font-size:1.15rem;color:#0b5d4b}.note{font-size:.9rem;color:#52606d}.cta{background:#0b5d4b;color:#fff;border-radius:12px;padding:16px 18px;margin:22px 0}
+.cta a{color:#fff;font-weight:700}a{color:#0b5d4b}nav{font-size:.92rem;margin-bottom:6px}footer{font-size:.85rem;color:#52606d;margin-top:32px}</style>
+</head>
+<body><main>
+<nav><a href="tools-ar.html">كل الأدوات</a> · <a href="vat-calculator-ar.html">ضريبة القيمة المضافة</a> · <a href="salary-budget-calculator-ar.html">تقسيم الراتب</a> · <a href="savings-goal-calculator-ar.html">هدف الادخار</a></nav>
+<h1>حاسبة هدف الادخار</h1>
+<p>هدفان في حاسبة واحدة: كم أدّخر كل شهر لأصل في موعد محدد؟ ومتى أصل إذا ادخرت مبلغًا ثابتًا؟</p>
+<div class="card"><div class="row"><div><label for="g">مبلغ الهدف</label><input id="g" type="number" inputmode="decimal" min="0" step="any" value="3000"></div><div><label for="h">المدّخر حاليًا</label><input id="h" type="number" inputmode="decimal" min="0" step="any" value="500"></div></div>
+<div class="row"><div><label for="n">المدة بالأشهر</label><input id="n" type="number" min="1" step="1" value="12"></div><div><label for="q">أو: ما أستطيع ادخاره شهريًا</label><input id="q" type="number" inputmode="decimal" min="0" step="any" value="150"></div></div>
+<table><tr><td>المتبقي للوصول إلى الهدف</td><td id="o1"></td></tr><tr class="big"><td>الادخار الشهري اللازم خلال المدة</td><td id="o2"></td></tr><tr><td>ما يعادله أسبوعيًا</td><td id="o3"></td></tr><tr class="big"><td>عدد الأشهر بالمبلغ الذي تستطيعه</td><td id="o4"></td></tr></table></div>
+<div class="cta">تابع أهداف الادخار شهرًا بشهر: النسخة الكاملة لـ12 شهرًا فيها ورقة أهداف، وهذه النسخة المجانية لشهر واحد: <a href="https://quietmerge.gumroad.com/l/mizaniya-free?utm_source=site&utm_medium=tool&utm_campaign=goal">حمّله من هنا</a>. النسخة الكاملة لسنة كاملة: <a href="https://quietmerge.gumroad.com/l/mizaniya?utm_source=site&utm_medium=tool&utm_campaign=goal">ميزانية الأسرة (9 دولارات)</a>.</div>
+<h2>كيف تُحسب؟</h2><p>المتبقي = مبلغ الهدف − المدّخر حاليًا. القسط الشهري = المتبقي ÷ عدد الأشهر. وعدد الأشهر بمبلغ ثابت = المتبقي ÷ المبلغ الشهري، مقرّبًا إلى الأعلى. الحساب بلا فوائد ولا عوائد: ما تدّخره هو ما تصل به.</p>
+<h2>ثلاث ملاحظات عملية</h2><p>اقتطع مبلغ الادخار يوم نزول الراتب لا آخر الشهر. اجعل لكل هدف اسمًا وموعدًا؛ الهدف المسمّى يصمد أكثر من «سأدّخر ما يتبقى». وإذا كان القسط اللازم أكبر مما تستطيع، مدّد المدة بدل أن تترك الهدف.</p>
+<p>لتعرف كم تستطيع ادخاره أصلًا، ابدأ من <a href="salary-budget-calculator-ar.html">حاسبة تقسيم الراتب</a>.</p>
+<footer>الحساب يجري في متصفحك؛ لا نحفظ الأرقام التي تكتبها ولا نرسلها. أدوات مجانية من Quietmerge. <a href="index.html">الرئيسية</a></footer>
+</main>
+<script>function f(n){return isFinite(n)?n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'—'}function v(id){return parseFloat(document.getElementById(id).value)||0}function s(id,t){document.getElementById(id).textContent=t}function calc(){var rem=Math.max(v('g')-v('h'),0),n=Math.max(Math.round(v('n')),1),q=v('q');s('o1',f(rem));s('o2',f(rem/n));s('o3',f(rem/n*12/52));s('o4',q>0?String(Math.ceil(rem/q)):'—')}
+['g','h','n','q'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc();</script>
+</body></html>
