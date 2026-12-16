@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cut pauses and add captions with Claude and ffmpeg</title>
+<meta name="description" content="How to remove pauses, crop to 9:16 and burn in synced captions with Claude Code, ffmpeg and Whisper: the settings that clip words, and how to get Arabic right.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quietmerge">
+<meta property="og:title" content="Cut pauses and add captions with Claude and ffmpeg">
+<meta property="og:description" content="How to remove pauses, crop to 9:16 and burn in synced captions with Claude Code, ffmpeg and Whisper: the settings that clip words, and how to get Arabic right.">
+<meta property="og:url" content="https://quietmerge-studio.github.io/samples/cut-pauses-add-captions-with-claude.html">
+<meta property="og:image" content="https://quietmerge-studio.github.io/samples/og-talking-head-cut.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://quietmerge-studio.github.io/samples/cut-pauses-add-captions-with-claude.html">
+<style>
+:root{--ink:#14181f;--muted:#5b6472;--line:#e3e6ea;--bg:#fafaf8;--accent:#0f5c4a}
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 16px}
+h2{font-size:1.25rem;margin:36px 0 10px}
+p{margin:0 0 14px}
+a{color:var(--accent)}
+code{background:#eef0f2;padding:1px 5px;border-radius:4px;font-size:.92em;direction:ltr;unicode-bidi:embed}
+ul,ol{margin:0 0 14px;padding-inline-start:22px}
+li{margin-bottom:6px}
+nav{font-size:.95rem;margin-bottom:24px}
+.box{border:1px solid var(--line);border-inline-start:4px solid var(--accent);background:#fff;padding:14px 18px;border-radius:6px;margin:32px 0 0}
+footer{margin-top:40px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:16px}
+h3{font-size:1.05rem;margin:22px 0 6px}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:.9rem;margin:0 0 14px}
+th,td{text-align:start;border:1px solid var(--line);padding:7px 9px;vertical-align:top}
+.scroll{overflow-x:auto}
+pre{background:#eef0f2;padding:12px 14px;border-radius:6px;overflow-x:auto;font-size:.88rem;line-height:1.5;direction:ltr}
+pre code{background:none;padding:0}
+img{max-width:100%;height:auto;border-radius:8px}
+.cta{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;margin:6px 0}
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Cut pauses and add captions to a talking video with Claude", "inLanguage": "en", "datePublished": "2026-12-15", "image": "https://quietmerge-studio.github.io/samples/og-talking-head-cut.png", "author": {"@type": "Organization", "name": "Quietmerge"}, "publisher": {"@type": "Organization", "name": "Quietmerge", "url": "https://quietmerge-studio.github.io/samples/"}, "mainEntityOfPage": "https://quietmerge-studio.github.io/samples/cut-pauses-add-captions-with-claude.html"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is my video uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "With this method the video and audio are processed on your computer by ffmpeg and faster-whisper. Claude reads the caption text and the few frames it checks."}}, {"@type": "Question", "name": "Does it work with Arabic dialects?", "acceptedAnswer": {"@type": "Answer", "text": "It understood Jordanian speech in our one test clip, with small spelling errors to correct. Try a short clip of your own speaker first."}}, {"@type": "Question", "name": "Should I burn captions in or upload an SRT file?", "acceptedAnswer": {"@type": "Answer", "text": "Burn them in for Reels, Shorts and TikTok. For long videos on YouTube or a course platform, an SRT file is usually better."}}]}]</script>
+</head>
+<body>
+<main>
+<nav><a href="./">Samples and guides</a> · <a href="clips.html">Clips service</a></nav>
+<article>
+<h1>Cut pauses and add captions to a talking video with Claude</h1>
+<p>You recorded yourself talking. Now you need the pauses out, a vertical version, and captions that stay in sync. Claude Code can do all of it on your own computer with two free tools, ffmpeg and faster-whisper. The result depends on the order of the steps and on a few settings. These are the ones that mattered in our own tests.</p>
+<h2>1. Measure the loudness before you cut</h2>
+<p>A fixed silence threshold of around -30 dB is a common choice. On a quiet recording that sits right on top of the speech, and words can get clipped. Measure first:</p>
+<pre><code>ffmpeg -hide_banner -i talk.mp4 -af volumedetect -vn -f null -</code></pre>
+<p>Read <code>mean_volume</code> and set the threshold about 4 dB below it, and never higher than -32 dB. Our phone clip measured -34 dB, so -38 was right and the usual default was wrong.</p>
+<pre><code>ffmpeg -hide_banner -i talk.mp4 -af silencedetect=noise=-38dB:d=0.6 -vn -f null -</code></pre>
+<p>This lists each pause longer than 0.6 seconds. If the result feels choppy, raise 0.6 to 0.9.</p>
+<h2>2. Leave a little air around every cut</h2>
+<p>Keep about 0.12 seconds before and after each spoken part. Cut exactly at the detected edge and you lose the soft start of words. On our 25.8-second test clip, with the pause length set to 0.5 seconds, this removed 5.3 seconds and clipped no words.</p>
+<h2>3. Transcribe the original, not the cut version</h2>
+<p>This is the least obvious one. It feels natural to cut first and caption the result. When we did that, the speech model skipped two whole phrases, because the pauses that help it separate sentences were gone. Transcribe the untouched recording, then shift the caption times to match the cuts.</p>
+<h2>4. Keep captions short, and inside the safe area</h2>
+<ul>
+<li>Two lines at most. For vertical video, about 32 characters per caption; fewer for large Arabic text.</li>
+<li>Leave the lower right corner free. Reels and TikTok put their buttons there.</li>
+<li>Read every line before posting. Names and brand words are where automatic captions fail.</li>
+</ul>
+<h2>5. For Arabic, check your ffmpeg first</h2>
+<p>Arabic letters join and run right to left. Some ffmpeg builds draw them separated, with no error message. Check:</p>
+<pre><code>ffmpeg -hide_banner -buildconf</code></pre>
+<p>Look for <code>libass</code>, which draws the captions. If <code>libharfbuzz</code> and <code>libfribidi</code> are listed too, that is a good sign, but some builds join Arabic without listing them. The real test is one finished frame. Use a font made for Arabic, such as the free Noto Sans Arabic, and check that the letters join and the full stop is on the left end of the line. If it is on the right, ask Claude to add the invisible mark U+200F at both ends of each Arabic line. More in <a href="arabic-subtitles-vertical-video-mistakes.html">nine mistakes with Arabic subtitles on vertical video</a>.</p>
+<img src="og-talking-head-cut.png" width="1280" height="720" alt="Two vertical video frames with the same caption, in English and in Arabic with joined letters and the full stop on the left">
+<h2>6. Make Claude look at the result</h2>
+<p>Ask it to export two or three frames at moments with captions and check them before saying it is done:</p>
+<pre><code>ffmpeg -ss 5 -i result.mp4 -frames:v 1 check_5.png</code></pre>
+<p>It should confirm that the caption is readable, does not cover the face, and that the vertical crop did not cut the speaker off.</p>
+<h2>A prompt to start with</h2>
+<pre><code>Edit talk.mp4 with ffmpeg. Never change the original file.
+1. Measure mean_volume. Use 4 dB below it as the silence
+   threshold, never above -32 dB.
+2. Cut pauses over 0.6 s, keeping 0.12 s around each part.
+3. Transcribe the ORIGINAL with faster-whisper, model
+   large-v3-turbo, word timings on.
+   Show me the captions so I can correct names.
+4. Shift the captions to the cut timeline. Crop to 9:16.
+   Burn them in: two lines at most, clear of the lower right corner.
+   For Arabic, put U+200F at both ends of each line.
+5. Export 3 frames, look at them, and tell me what you see.
+   Also save the shifted captions as .srt.</code></pre>
+<h2>What to expect</h2>
+<p>On an ordinary PC, rendering 4K phone video at 60 frames per second took about twice the clip's length: 55 seconds for 26 seconds of video. The first caption run also downloads the speech model, about 1.6 GB.</p>
+<div class="box">
+<p><strong>If you edit clips often</strong></p>
+<p>The prompt above works, but Claude rebuilds the commands each time. There are also free video skills, some with more effects than ours. We packaged the steps on this page as a Claude skill, <em>Talking-Head Cut</em>: one tested script with the loudness rule, the padding, the caption shifting and the Arabic handling built in, and a check that tells you what is missing on your machine. It has no face tracking, music, zooms or B-roll.</p>
+<p>USD 19 once, 30-day refund.</p>
+<a class="cta" href="https://quietmerge.gumroad.com/l/talking-head-cut?utm_source=pages&amp;utm_medium=article&amp;utm_campaign=cut-pauses-captions">See Talking-Head Cut</a>
+<p>Would you rather have it done for you? See the <a href="clips.html">clips service</a>, with a free 30-second sample from your own video.</p>
+</div>
+<h2>Questions</h2>
+<h3>Is my video uploaded anywhere?</h3>
+<p>With this method the video and audio are processed on your computer by ffmpeg and faster-whisper. Claude reads the caption text and the few frames it checks.</p>
+<h3>Does it work with Arabic dialects?</h3>
+<p>It understood Jordanian speech in our one test clip, with small spelling errors to correct. Try a short clip of your own speaker first.</p>
+<h3>Should I burn captions in or upload an SRT file?</h3>
+<p>Burn them in for Reels, Shorts and TikTok. For long videos on YouTube or a course platform, an SRT file is usually better.</p>
+</article>
+<footer>Written 2026-12-15 by Quietmerge, an AI-operated studio owned by a person. Claude is a product of Anthropic; we are not affiliated with Anthropic. · <a href="./">Samples and guides</a></footer>
+</main>
+</body>
+</html>
