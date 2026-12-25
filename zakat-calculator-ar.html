@@ -2,58 +2,11 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>حاسبة زكاة المال: النصاب ومقدار الزكاة خطوة بخطوة</title>
-<meta name="description" content="حاسبة زكاة المال للأفراد: اكتب مدخراتك وذهب الادخار وسعر الجرام لتعرف هل بلغت النصاب وكم زكاتك، وفق الدليل الإرشادي لهيئة الزكاة السعودية. بلا تسجيل.">
-<link rel="canonical" href="https://quietmerge-studio.github.io/samples/zakat-calculator-ar.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Quietmerge">
-<meta property="og:title" content="حاسبة زكاة المال: النصاب ومقدار الزكاة خطوة بخطوة">
-<meta property="og:description" content="حاسبة زكاة المال للأفراد: اكتب مدخراتك وذهب الادخار وسعر الجرام لتعرف هل بلغت النصاب وكم زكاتك، وفق الدليل الإرشادي لهيئة الزكاة السعودية. بلا تسجيل.">
-<meta property="og:url" content="https://quietmerge-studio.github.io/samples/zakat-calculator-ar.html">
-<meta property="og:image" content="https://quietmerge-studio.github.io/samples/budget-dashboard.png">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة زكاة المال للأفراد", "url": "https://quietmerge-studio.github.io/samples/zakat-calculator-ar.html", "inLanguage": "ar", "description": "حاسبة زكاة المال للأفراد: اكتب مدخراتك وذهب الادخار وسعر الجرام لتعرف هل بلغت النصاب وكم زكاتك، وفق الدليل الإرشادي لهيئة الزكاة السعودية. بلا تسجيل.", "publisher": {"@type": "Organization", "name": "Quietmerge"}, "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
-<style>body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",sans-serif;background:#f6f7f9;color:#16202a;line-height:1.8}
-main{max-width:720px;margin:0 auto;padding:20px 16px 48px}h1{font-size:1.6rem;line-height:1.5;margin:.4em 0}h2{font-size:1.15rem;margin-top:1.8em}
-.card{background:#fff;border:1px solid #dde2e8;border-radius:12px;padding:18px;margin:16px 0}
-label{display:block;font-weight:600;margin:12px 0 4px}input,select{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid #b9c2cc;border-radius:8px;background:#fff}
-.row{display:flex;gap:12px;flex-wrap:wrap}.row>div{flex:1 1 180px}
-table{width:100%;border-collapse:collapse;margin-top:14px}td{padding:9px 6px;border-bottom:1px solid #e6eaee}td:last-child{text-align:left;font-weight:700;direction:ltr}
-.big td{font-size:1.15rem;color:#0b5d4b}.note{font-size:.9rem;color:#52606d}.cta{background:#0b5d4b;color:#fff;border-radius:12px;padding:16px 18px;margin:22px 0}
-.cta a{color:#fff;font-weight:700}a{color:#0b5d4b}nav{font-size:.92rem;margin-bottom:6px}footer{font-size:.85rem;color:#52606d;margin-top:32px}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://quietmerge.netlify.app/samples/zakat-calculator-ar">
+<script>if(location.search||location.hash){window.stop();location.replace(document.querySelector('link[rel=canonical]').href+location.search+location.hash)}</script>
+<meta http-equiv="refresh" content="0; url=https://quietmerge.netlify.app/samples/zakat-calculator-ar">
 </head>
-<body><main>
-<nav><a href="tools-ar.html">كل الأدوات</a> · <a href="vat-calculator-ar.html">ضريبة القيمة المضافة</a> · <a href="salary-budget-calculator-ar.html">تقسيم الراتب</a> · <a href="savings-goal-calculator-ar.html">هدف الادخار</a> · <a href="percentage-calculator-ar.html">النسبة المئوية</a> · <a href="discount-calculator-ar.html">الخصم</a> · <a href="installment-calculator-ar.html">التقسيط</a> · <a href="end-of-service-calculator-ar.html">نهاية الخدمة</a> · <a href="zakat-calculator-ar.html">زكاة المال</a></nav>
-<h1>حاسبة زكاة المال للأفراد</h1>
-<p>اكتب ما تملكه يوم وجوب الزكاة وسعر جرام الذهب والفضة في بلدك ذلك اليوم. الحاسبة تقارن المجموع بالنصاب ثم تحسب ربع العشر، وكل المبالغ بعملة واحدة تختارها أنت.</p>
-<div class="card"><label for="a">النقود: في اليد والحسابات البنكية</label><input id="a" type="number" inputmode="decimal" min="0" step="any" value="10000">
-<div class="row"><div><label for="g">ذهب للادخار أو التجارة (جرام)</label><input id="g" type="number" inputmode="decimal" min="0" step="any" value="0"></div><div><label for="c">العيار</label><select id="c"><option value="24">24</option><option value="22">22</option><option value="21">21</option><option value="18">18</option></select></div></div>
-<label for="t">بضاعة اشتريتها بنية التجارة، وأسهم أو صناديق للمتاجرة (بسعر السوق اليوم)</label><input id="t" type="number" inputmode="decimal" min="0" step="any" value="0">
-<label for="r">ديون لك على شخص قادر على السداد وغير مماطل</label><input id="r" type="number" inputmode="decimal" min="0" step="any" value="0">
-<div class="row"><div><label for="pg">سعر جرام الذهب عيار 24 اليوم</label><input id="pg" type="number" inputmode="decimal" min="0" step="any" value=""></div><div><label for="ps">سعر جرام الفضة الخالصة اليوم</label><input id="ps" type="number" inputmode="decimal" min="0" step="any" value=""></div></div>
-<label for="k">النصاب الذي تعتمده</label><select id="k"><option value="min">الأقل من نصاب الذهب والفضة (دليل الهيئة السعودية)</option><option value="gold">نصاب الذهب: 85 جرامًا عيار 24</option><option value="g21">نصاب الذهب: 85 جرامًا عيار 21 (دار الإفتاء المصرية)</option><option value="silver">نصاب الفضة: 595 جرامًا</option></select>
-<table><tr><td>مجموع المال الزكوي</td><td id="o1"></td></tr><tr><td>قيمة النصاب اليوم</td><td id="o2"></td></tr><tr class="big"><td>الزكاة (2.5%)</td><td id="o3"></td></tr></table><p class="note" id="w1" aria-live="polite"></p></div>
-<div class="cta">تريد أن تعرف رصيدك يوم الزكاة دون بحث؟ سجّل دخلك ومصروفك في ملف Excel عربي مجاني: <a href="https://quietmerge.gumroad.com/l/mizaniya-free?utm_source=site&utm_medium=tool&utm_campaign=zakat">حمّله من هنا</a>. النسخة الكاملة لسنة كاملة: <a href="https://quietmerge.gumroad.com/l/mizaniya?utm_source=site&utm_medium=tool&utm_campaign=zakat">ميزانية الأسرة (9 دولارات)</a>.</div>
-<h2>كيف تُحسب زكاة المال؟</h2><p>اجمع النقود وما في حكمها، وقارن المجموع بالنصاب. إذا بلغه ومرّت عليه سنة هجرية فالزكاة ربع العشر: المجموع ÷ 40، أي 2.5%. مثال: 40,000 زكاتها 1,000.</p>
-<h2>أي نصاب أختار؟</h2><p>نصاب الذهب 85 جرامًا من الذهب الخالص، ونصاب الفضة 595 جرامًا من الفضة الخالصة. بحسب دليل هيئة الزكاة والضريبة والجمارك في السعودية، نصاب النقود هو قيمة الأقل منهما، وهو عادةً نصاب الفضة. وتقدّره <a href="https://www.dar-alifta.org/ar/fatwa/details/16827" rel="noopener">دار الإفتاء المصرية</a> بقيمة 85 جرامًا من الذهب عيار 21. لذلك تركنا لك الاختيار: اتبع جهة الإفتاء في بلدك.</p><p>إذا كان كل ما تملكه ذهبًا فالمقارنة بنصاب الذهب وحده. وإذا كان معك ذهب ونقود فالأداة تجمعهما. وإذا كان ذهبك من أكثر من عيار فحوّل كل وزن إلى عيار 24 (الوزن × العيار ÷ 24) واجمعها.</p>
-<h2>ما الذي يدخل في الحساب؟</h2>
-<div class="card"><p style="margin-top:0"><b>يدخل:</b> النقود والمدخرات وما تبقى من الراتب، الذهب المدخر أو المعد للتجارة أو التأجير، البضاعة المشتراة بنية التجارة بسعر السوق، الأسهم ووحدات الصناديق المعدة للمتاجرة بقيمتها السوقية، والدين الذي لك على شخص قادر غير مماطل.</p>
-<p style="margin-bottom:0"><b>لا يدخل بحسب الدليل نفسه:</b> حلي الذهب المعد للاستعمال أو الإعارة، والعقار الذي تسكنه أو تؤجره (وتُزكى أجرته مع نقودك)، والدين الذي لك على عاجز أو مماطل حتى تقبضه وتمر عليه سنة.</p></div>
-<p><b>الديون التي عليك:</b> الدليل ينص على أنها لا تُحسم، وأن المال يُزكى كاملًا؛ ولهذا لا توجد لها خانة هنا. في المسألة وفي زكاة الحلي المستعمل آراء فقهية أخرى، فاسأل جهة الإفتاء التي تتبعها إن كان عليك دين كبير أو لديك حلي كثير.</p>
-<h2>كيف أزكّي راتبًا يدخل كل شهر؟</h2><p>لا يلزمك تتبع كل راتب على حدة: يجيز الدليل أن تحدد يومًا واحدًا في السنة الهجرية تزكي فيه جميع ما تملكه من نقود. اختر يومًا ثابتًا تتذكره، مثل أول رمضان، واكتب أرصدتك كلها فيه. ما لم تمر عليه سنة بعد، كراتب الشهر الأخير، تكون زكاته معجلة.</p>
-<h2>ما الذي لا تحسبه الأداة؟</h2><p>زكاة الأسهم والصناديق المعدة للاستثمار الطويل (تُحسب من موجوداتها الزكوية؛ وفي الشركات المساهمة السعودية يكتفي المستثمر بإخراج الشركة الزكاة عنه، بخلاف أسهم المتاجرة)، وزكاة الزروع والأنعام، وزكاة الشركات. وإذا كنت تملك فضة فأضف قيمتها إلى خانة النقود.</p>
-<p class="note">المصدر: هيئة الزكاة والضريبة والجمارك، <a href="https://www.zatca.gov.sa/ar/HelpCenter/guidelines/Documents/Zakat_Individual.pdf" rel="noopener">الدليل الإرشادي للأحكام الفقهية لزكاة الأفراد (مارس 2023)</a> و<a href="https://zatca.gov.sa/ar/HelpCenter/guidelines/Documents/Simplified-Zakat-Individual.pdf" rel="noopener">الدليل المبسط</a>، قُوبلت الصفحة بنصهما في 16 ديسمبر 2026. ونصاب دار الإفتاء المصرية من <a href="https://www.dar-alifta.org/ar/fatwa/details/16827" rel="noopener">فتواها في نصاب زكاة المال</a> و<a href="https://www.dar-alifta.org/ar/fatwa/details/21692/" rel="noopener">سبب اعتماد عيار 21</a>. وللهيئة <a href="https://zatca.gov.sa/ar/eServices/Pages/eServices-306.aspx" rel="noopener">حاسبة رسمية للأفراد</a>. هذه الصفحة أداة حساب أُعدّت بمساعدة الذكاء الاصطناعي، وليست فتوى.</p>
-<h2>أسئلة شائعة</h2><h3 style="font-size:1rem;margin-bottom:0">كم زكاة 100,000؟</h3><p style="margin-top:4px">إذا بلغ المال النصاب ومرّت عليه سنة هجرية فزكاة 100,000 هي 2,500، أي المبلغ ÷ 40.</p><h3 style="font-size:1rem;margin-bottom:0">كم نصاب زكاة المال اليوم؟</h3><p style="margin-top:4px">لا يوجد رقم ثابت. اضرب 85 في سعر جرام الذهب الخالص، و595 في سعر جرام الفضة الخالصة. بحسب دليل الهيئة السعودية نصاب النقود هو الأقل منهما.</p><h3 style="font-size:1rem;margin-bottom:0">هل على الذهب الملبوس زكاة؟</h3><p style="margin-top:4px">بحسب الدليل الإرشادي للهيئة السعودية لا زكاة في الحلي المعد للاستعمال أو الإعارة، وتجب في المعد للتجارة أو التأجير أو المدخر للبيع. وفي المسألة آراء أخرى، فاسأل جهة الإفتاء في بلدك.</p>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كم زكاة 100,000؟", "acceptedAnswer": {"@type": "Answer", "text": "إذا بلغ المال النصاب ومرّت عليه سنة هجرية فزكاة 100,000 هي 2,500، أي المبلغ ÷ 40."}}, {"@type": "Question", "name": "كم نصاب زكاة المال اليوم؟", "acceptedAnswer": {"@type": "Answer", "text": "لا يوجد رقم ثابت. اضرب 85 في سعر جرام الذهب الخالص، و595 في سعر جرام الفضة الخالصة. بحسب دليل الهيئة السعودية نصاب النقود هو الأقل منهما."}}, {"@type": "Question", "name": "هل على الذهب الملبوس زكاة؟", "acceptedAnswer": {"@type": "Answer", "text": "بحسب الدليل الإرشادي للهيئة السعودية لا زكاة في الحلي المعد للاستعمال أو الإعارة، وتجب في المعد للتجارة أو التأجير أو المدخر للبيع. وفي المسألة آراء أخرى، فاسأل جهة الإفتاء في بلدك."}}]}</script>
-<footer>الحساب يجري في متصفحك؛ لا نحفظ الأرقام التي تكتبها ولا نرسلها. أدوات مجانية من Quietmerge. <a href="index.html">الرئيسية</a></footer>
-</main>
-<script>function f(n){return isFinite(n)?n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'—'}function v(id){return parseFloat(document.getElementById(id).value)||0}function s(id,t){document.getElementById(id).textContent=t}function calc(){var P=function(i){return Math.max(v(i),0)},k=document.getElementById('k').value,pg=P('pg'),ps=P('ps'),g=P('g')*v('c')/24,rest=P('a')+P('t')+P('r'),only=g>0&&!rest,G=k=='g21'?85*21/24:85,useS=!only&&(k=='min'||k=='silver'),need=[];
-if((k!='silver'||g>0)&&!pg)need.push('سعر جرام الذهب');if(useS&&!ps)need.push('سعر جرام الفضة');
-if(need.length){s('o1','—');s('o2','—');s('o3','—');s('w1','اكتب '+need.join(' و')+' لتظهر النتيجة. لا نعرض سعرًا جاهزًا لأنه يتغير كل يوم.');return}
-if(pg&&ps&&pg<=ps){s('o1','—');s('o2','—');s('o3','—');s('w1','تحقق من السعرين: سعر جرام الذهب يجب أن يكون أعلى من سعر جرام الفضة.');return}
-var T=rest+g*pg,N=only?G*pg:k=='silver'?595*ps:k=='min'?Math.min(85*pg,595*ps):G*pg,ok=T>=N-1e-6;
-s('o1',f(T));s('o2',f(N));s('o3',f(ok?T/40:0));
-s('w1',(ok?'بلغ المال النصاب. تجب الزكاة في ما مرّت عليه سنة هجرية وهو في ملكك، وإن اخترت يومًا واحدًا في السنة فما لم تمر عليه سنة تُخرج زكاته معجلة.':'المال أقل من النصاب، فلا زكاة فيه بهذه الأرقام.')+(only?' الذهب وحده يُقارن بنصاب الذهب.':'')+(g>0&&!only&&g<G?' ذهبك وحده دون نصاب الذهب، وجمعناه مع بقية مالك؛ ولم نجد في الدليل نصًا صريحًا على ذلك، فاسأل جهة الإفتاء.':''))}
-['a','g','c','t','r','pg','ps','k'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc();</script>
-</body></html>
+<body><p>انتقلت هذه الصفحة إلى <a href="https://quietmerge.netlify.app/samples/zakat-calculator-ar">https://quietmerge.netlify.app/samples/zakat-calculator-ar</a></p></body>
+</html>

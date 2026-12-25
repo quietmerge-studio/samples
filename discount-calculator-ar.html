@@ -2,42 +2,11 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>حاسبة الخصم: السعر بعد الخصم وقيمة التوفير | Quietmerge</title>
-<meta name="description" content="حاسبة الخصم بالعربي: اكتب السعر ونسبة الخصم لتعرف السعر بعد الخصم وكم وفّرت، مع خصم إضافي فوق الخصم الأول ونسبة الخصم الفعلية. بلا تسجيل.">
-<link rel="canonical" href="https://quietmerge-studio.github.io/samples/discount-calculator-ar.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Quietmerge">
-<meta property="og:title" content="حاسبة الخصم: السعر بعد الخصم وقيمة التوفير | Quietmerge">
-<meta property="og:description" content="حاسبة الخصم بالعربي: اكتب السعر ونسبة الخصم لتعرف السعر بعد الخصم وكم وفّرت، مع خصم إضافي فوق الخصم الأول ونسبة الخصم الفعلية. بلا تسجيل.">
-<meta property="og:url" content="https://quietmerge-studio.github.io/samples/discount-calculator-ar.html">
-<meta property="og:image" content="https://quietmerge-studio.github.io/samples/budget-dashboard.png">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة الخصم", "url": "https://quietmerge-studio.github.io/samples/discount-calculator-ar.html", "inLanguage": "ar", "description": "حاسبة الخصم بالعربي: اكتب السعر ونسبة الخصم لتعرف السعر بعد الخصم وكم وفّرت، مع خصم إضافي فوق الخصم الأول ونسبة الخصم الفعلية. بلا تسجيل.", "publisher": {"@type": "Organization", "name": "Quietmerge"}, "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
-<style>body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",sans-serif;background:#f6f7f9;color:#16202a;line-height:1.8}
-main{max-width:720px;margin:0 auto;padding:20px 16px 48px}h1{font-size:1.6rem;line-height:1.5;margin:.4em 0}h2{font-size:1.15rem;margin-top:1.8em}
-.card{background:#fff;border:1px solid #dde2e8;border-radius:12px;padding:18px;margin:16px 0}
-label{display:block;font-weight:600;margin:12px 0 4px}input,select{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid #b9c2cc;border-radius:8px;background:#fff}
-.row{display:flex;gap:12px;flex-wrap:wrap}.row>div{flex:1 1 180px}
-table{width:100%;border-collapse:collapse;margin-top:14px}td{padding:9px 6px;border-bottom:1px solid #e6eaee}td:last-child{text-align:left;font-weight:700;direction:ltr}
-.big td{font-size:1.15rem;color:#0b5d4b}.note{font-size:.9rem;color:#52606d}.cta{background:#0b5d4b;color:#fff;border-radius:12px;padding:16px 18px;margin:22px 0}
-.cta a{color:#fff;font-weight:700}a{color:#0b5d4b}nav{font-size:.92rem;margin-bottom:6px}footer{font-size:.85rem;color:#52606d;margin-top:32px}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://quietmerge.netlify.app/samples/discount-calculator-ar">
+<script>if(location.search||location.hash){window.stop();location.replace(document.querySelector('link[rel=canonical]').href+location.search+location.hash)}</script>
+<meta http-equiv="refresh" content="0; url=https://quietmerge.netlify.app/samples/discount-calculator-ar">
 </head>
-<body><main>
-<nav><a href="tools-ar.html">كل الأدوات</a> · <a href="vat-calculator-ar.html">ضريبة القيمة المضافة</a> · <a href="salary-budget-calculator-ar.html">تقسيم الراتب</a> · <a href="savings-goal-calculator-ar.html">هدف الادخار</a> · <a href="percentage-calculator-ar.html">النسبة المئوية</a> · <a href="discount-calculator-ar.html">الخصم</a> · <a href="installment-calculator-ar.html">التقسيط</a> · <a href="end-of-service-calculator-ar.html">نهاية الخدمة</a> · <a href="zakat-calculator-ar.html">زكاة المال</a></nav>
-<h1>حاسبة الخصم</h1>
-<p>اكتب السعر الأصلي ونسبة الخصم. إذا كان هناك خصم إضافي (مثل كوبون فوق تخفيض الموسم) اكتبه في الخانة الثانية، والحاسبة تطبّقه على السعر بعد الخصم الأول كما تفعل أغلب المتاجر.</p>
-<div class="card"><label for="a">السعر الأصلي</label><input id="a" type="number" inputmode="decimal" min="0" step="any" value="250">
-<div class="row"><div><label for="d1">الخصم %</label><input id="d1" type="number" inputmode="decimal" min="0" max="100" step="any" value="30"></div><div><label for="d2">خصم إضافي % (اختياري)</label><input id="d2" type="number" inputmode="decimal" min="0" max="100" step="any" value="0"></div></div>
-<table><tr><td>السعر بعد الخصم الأول</td><td id="o1"></td></tr><tr class="big"><td>السعر النهائي</td><td id="o2"></td></tr><tr><td>قيمة التوفير</td><td id="o3"></td></tr><tr><td>نسبة الخصم الفعلية</td><td id="o4"></td></tr></table></div>
-<div class="cta">وفّرت؟ سجّل التوفير في ميزانيتك: ملف Excel عربي مجاني لشهر واحد: <a href="https://quietmerge.gumroad.com/l/mizaniya-free?utm_source=site&utm_medium=tool&utm_campaign=discount">حمّله من هنا</a>. النسخة الكاملة لسنة كاملة: <a href="https://quietmerge.gumroad.com/l/mizaniya?utm_source=site&utm_medium=tool&utm_campaign=discount">ميزانية الأسرة (9 دولارات)</a>.</div>
-<h2>كيف يُحسب الخصم؟</h2><p>السعر بعد الخصم = السعر × (1 − نسبة الخصم ÷ 100). مثال: 250 بخصم 30% = 250 × 0.70 = 175، والتوفير 75.</p>
-<h2>خصم فوق خصم لا يُجمع</h2><p>خصم 30% ثم 20% إضافي لا يساوي 50%. الخصم الثاني يُطبّق على السعر بعد الأول: 250 → 175 → 140، أي خصم فعلي 44%. لهذا تعرض الحاسبة «نسبة الخصم الفعلية». تحقق من شروط المتجر نفسه، فبعض المتاجر تحسب الكوبون من السعر الأصلي.</p>
-<p>هل السعر المعروض شامل الضريبة؟ احسب ذلك في <a href="vat-calculator-ar.html">حاسبة ضريبة القيمة المضافة</a>.</p>
-<h2>أسئلة شائعة</h2><h3 style="font-size:1rem;margin-bottom:0">كم السعر بعد خصم 25% على 400؟</h3><p style="margin-top:4px">400 × 0.75 = 300، والتوفير 100.</p><h3 style="font-size:1rem;margin-bottom:0">هل خصم 50% ثم 20% يساوي 70%؟</h3><p style="margin-top:4px">لا. 100 بعد 50% = 50، ثم بعد 20% = 40، فالخصم الفعلي 60%.</p><h3 style="font-size:1rem;margin-bottom:0">كيف أعرف نسبة الخصم إذا كنت أعرف السعرين؟</h3><p style="margin-top:4px">(السعر القديم − السعر الجديد) ÷ السعر القديم × 100. مثال: من 250 إلى 175 = 30%.</p>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كم السعر بعد خصم 25% على 400؟", "acceptedAnswer": {"@type": "Answer", "text": "400 × 0.75 = 300، والتوفير 100."}}, {"@type": "Question", "name": "هل خصم 50% ثم 20% يساوي 70%؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. 100 بعد 50% = 50، ثم بعد 20% = 40، فالخصم الفعلي 60%."}}, {"@type": "Question", "name": "كيف أعرف نسبة الخصم إذا كنت أعرف السعرين؟", "acceptedAnswer": {"@type": "Answer", "text": "(السعر القديم − السعر الجديد) ÷ السعر القديم × 100. مثال: من 250 إلى 175 = 30%."}}]}</script>
-<footer>الحساب يجري في متصفحك؛ لا نحفظ الأرقام التي تكتبها ولا نرسلها. أدوات مجانية من Quietmerge. <a href="index.html">الرئيسية</a></footer>
-</main>
-<script>function f(n){return isFinite(n)?n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'—'}function v(id){return parseFloat(document.getElementById(id).value)||0}function s(id,t){document.getElementById(id).textContent=t}function calc(){var a=v('a'),p1=a*(1-v('d1')/100),p2=p1*(1-v('d2')/100);s('o1',f(p1));s('o2',f(p2));s('o3',f(a-p2));s('o4',a?f((a-p2)/a*100)+'%':'—')}
-['a','d1','d2'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc();</script>
-</body></html>
+<body><p>انتقلت هذه الصفحة إلى <a href="https://quietmerge.netlify.app/samples/discount-calculator-ar">https://quietmerge.netlify.app/samples/discount-calculator-ar</a></p></body>
+</html>

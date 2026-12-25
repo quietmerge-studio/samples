@@ -2,54 +2,11 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>حاسبة مكافأة نهاية الخدمة: الاستقالة الآن أم لاحقًا؟</title>
-<meta name="description" content="حاسبة مكافأة نهاية الخدمة في القطاع الخاص السعودي حسب المواد 84 و85 و87: المكافأة الكاملة، وما تستحقه عند الاستقالة، وكم يتغير المبلغ إذا أكملت إلى الشريحة التالية.">
-<link rel="canonical" href="https://quietmerge-studio.github.io/samples/end-of-service-calculator-ar.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Quietmerge">
-<meta property="og:title" content="حاسبة مكافأة نهاية الخدمة: الاستقالة الآن أم لاحقًا؟">
-<meta property="og:description" content="حاسبة مكافأة نهاية الخدمة في القطاع الخاص السعودي حسب المواد 84 و85 و87: المكافأة الكاملة، وما تستحقه عند الاستقالة، وكم يتغير المبلغ إذا أكملت إلى الشريحة التالية.">
-<meta property="og:url" content="https://quietmerge-studio.github.io/samples/end-of-service-calculator-ar.html">
-<meta property="og:image" content="https://quietmerge-studio.github.io/samples/budget-dashboard.png">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة مكافأة نهاية الخدمة (السعودية، القطاع الخاص)", "url": "https://quietmerge-studio.github.io/samples/end-of-service-calculator-ar.html", "inLanguage": "ar", "description": "حاسبة مكافأة نهاية الخدمة في القطاع الخاص السعودي حسب المواد 84 و85 و87: المكافأة الكاملة، وما تستحقه عند الاستقالة، وكم يتغير المبلغ إذا أكملت إلى الشريحة التالية.", "publisher": {"@type": "Organization", "name": "Quietmerge"}, "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
-<style>body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",sans-serif;background:#f6f7f9;color:#16202a;line-height:1.8}
-main{max-width:720px;margin:0 auto;padding:20px 16px 48px}h1{font-size:1.6rem;line-height:1.5;margin:.4em 0}h2{font-size:1.15rem;margin-top:1.8em}
-.card{background:#fff;border:1px solid #dde2e8;border-radius:12px;padding:18px;margin:16px 0}
-label{display:block;font-weight:600;margin:12px 0 4px}input,select{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid #b9c2cc;border-radius:8px;background:#fff}
-.row{display:flex;gap:12px;flex-wrap:wrap}.row>div{flex:1 1 180px}
-table{width:100%;border-collapse:collapse;margin-top:14px}td{padding:9px 6px;border-bottom:1px solid #e6eaee}td:last-child{text-align:left;font-weight:700;direction:ltr}
-.big td{font-size:1.15rem;color:#0b5d4b}.note{font-size:.9rem;color:#52606d}.cta{background:#0b5d4b;color:#fff;border-radius:12px;padding:16px 18px;margin:22px 0}
-.cta a{color:#fff;font-weight:700}a{color:#0b5d4b}nav{font-size:.92rem;margin-bottom:6px}footer{font-size:.85rem;color:#52606d;margin-top:32px}</style>
+<title>حاسبة مكافأة نهاية الخدمة في السعودية: استقالة أو انتهاء عقد</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://quietmerge.netlify.app/samples/end-of-service-calculator-ar">
+<script>if(location.search||location.hash){window.stop();location.replace(document.querySelector('link[rel=canonical]').href+location.search+location.hash)}</script>
+<meta http-equiv="refresh" content="0; url=https://quietmerge.netlify.app/samples/end-of-service-calculator-ar">
 </head>
-<body><main>
-<nav><a href="tools-ar.html">كل الأدوات</a> · <a href="vat-calculator-ar.html">ضريبة القيمة المضافة</a> · <a href="salary-budget-calculator-ar.html">تقسيم الراتب</a> · <a href="savings-goal-calculator-ar.html">هدف الادخار</a> · <a href="percentage-calculator-ar.html">النسبة المئوية</a> · <a href="discount-calculator-ar.html">الخصم</a> · <a href="installment-calculator-ar.html">التقسيط</a> · <a href="end-of-service-calculator-ar.html">نهاية الخدمة</a> · <a href="zakat-calculator-ar.html">زكاة المال</a></nav>
-<h1>حاسبة مكافأة نهاية الخدمة (السعودية، القطاع الخاص)</h1>
-<p>اكتب آخر أجر شهري ومدة خدمتك وسبب انتهاء العلاقة. الحاسبة تعطيك المكافأة، وإذا كان السبب استقالة تريك أيضًا كم يصبح المبلغ لو أكملت إلى الشريحة التالية.</p>
-<div class="card"><label for="w">آخر أجر شهري (الأساسي مع البدلات المستحقة)</label><input id="w" type="number" inputmode="decimal" min="0" step="any" value="6000">
-<div class="row"><div><label for="y">سنوات الخدمة</label><input id="y" type="number" inputmode="numeric" min="0" step="1" value="4"></div><div><label for="mo">أشهر</label><input id="mo" type="number" inputmode="numeric" min="0" max="11" step="1" value="6"></div><div><label for="dd">أيام</label><input id="dd" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></div></div>
-<label for="k">سبب انتهاء العلاقة</label><select id="k"><option value="res">استقالة</option><option value="end">انتهاء العقد أو إنهاؤه من صاحب العمل</option><option value="a87">ترك العمل لحالة من المادة 81 أو 87 (الشرح أسفل الصفحة)</option><option value="a80">فسخ صحيح وفق المادة 80، أو خلال فترة التجربة</option></select>
-<table><tr><td>المكافأة الكاملة (المادة 84)</td><td id="o1"></td></tr><tr><td>النسبة المستحقة حسب السبب</td><td id="o2"></td></tr><tr class="big"><td>ما تستحقه</td><td id="o3"></td></tr><tr id="nx"><td id="o4"></td><td id="o5"></td></tr></table><p class="note" id="w1"></p></div>
-<div class="cta">تستعد لفترة بين وظيفتين؟ خطّط لمصروف الشهر في ملف Excel عربي مجاني: <a href="https://quietmerge.gumroad.com/l/mizaniya-free?utm_source=site&utm_medium=tool&utm_campaign=eosb">حمّله من هنا</a>. النسخة الكاملة لسنة كاملة: <a href="https://quietmerge.gumroad.com/l/mizaniya?utm_source=site&utm_medium=tool&utm_campaign=eosb">ميزانية الأسرة (9 دولارات)</a>.</div>
-<h2>كيف تُحسب المكافأة؟</h2><p><b>المكافأة الكاملة (المادة 84):</b> أجر نصف شهر عن كل سنة من السنوات الخمس الأولى، وأجر شهر عن كل سنة بعدها، على أساس الأجر الأخير. وكسور السنة تُحسب بنسبتها. مثال: أجر 6,000 وخدمة 7 سنوات: (3,000 × 5) + (6,000 × 2) = 27,000.</p>
-<p><b>عند الاستقالة (المادة 85):</b></p>
-<div class="card"><table style="margin-top:0"><tr><td>أقل من سنتين</td><td>0</td></tr><tr><td>من سنتين إلى خمس سنوات</td><td>1/3</td></tr><tr><td>أكثر من خمس سنوات وأقل من عشر</td><td>2/3</td></tr><tr><td>عشر سنوات فأكثر</td><td>100%</td></tr></table></div>
-<p>لهذا قد يغيّر تاريخ انتهاء الخدمة المبلغ كثيرًا: بأجر 6,000، من يستقيل عند خمس سنوات تمامًا يستحق ثلث 15,000 أي 5,000، ومن يستقيل بعد تجاوزها بقليل يستحق الثلثين، أي نحو 10,000. العبرة بمدة الخدمة حتى انتهاء العقد لا بيوم تقديم الطلب: بحسب المادة 79 مكرر ينتهي العقد بقبول صاحب العمل للاستقالة، أو بمضي 30 يومًا دون رد، ويجوز له قبل مضي الثلاثين يومًا تأجيل القبول حتى 60 يومًا بأسباب مكتوبة. وللعامل أن يعدل عن استقالته خلال سبعة أيام من تقديمها.</p>
-<h2>تركت العمل لسبب لا ذنب لك فيه؟</h2><p>لا تختر «استقالة» قبل أن تراجع حالتين. <b>المادة 81:</b> للعامل ترك العمل دون إشعار مع احتفاظه بحقوقه النظامية كلها في حالات محددة، منها إخلال صاحب العمل بالتزاماته الجوهرية، والاعتداء أو الإهانة، وخطر جسيم في مقر العمل يعلم به ولا يزيله. <b>المادة 87:</b> تُستحق المكافأة كاملة عند ترك العمل لقوة قاهرة، وللعاملة إذا أنهت العقد خلال ستة أشهر من زواجها أو ثلاثة أشهر من الوضع. إثبات الحالة قد يكون محل خلاف، فاسأل مختصًا أو الوزارة قبل ترك العمل.</p>
-<h2>متى تُدفع، وما الذي لا تعرفه الحاسبة؟</h2><p>المادة 88: تُصفّى الحقوق خلال أسبوع على الأكثر من انتهاء العلاقة، أو خلال أسبوعين إذا كان العامل هو من أنهى العقد. ولصاحب العمل أن يحسم دينًا مستحقًا له بسبب العمل.</p>
-<p>وتجيز المادة 86 الاتفاق على استبعاد العمولات وما يشبهها من عناصر الأجر المتغيرة. ولا تحسب الأداة رصيد الإجازات ولا التعويض عن الإنهاء ولا مستحقات موظفي الحكومة، وتحوّل الأيام إلى كسر من سنة 365 يومًا، فقد يظهر فرق بسيط عن حساب جهة العمل.</p>
-<p>وإذا انتهى العقد خلال فترة التجربة، من أي طرف، فلا مكافأة عن تلك المدة (المادة 54).</p>
-<p class="note">المصدر: نظام العمل السعودي، <a href="https://www.hrsd.gov.sa/node/5576001" rel="noopener">المواد 54 و79 مكرر و80 و81 و84 إلى 88 في موقع وزارة الموارد البشرية والتنمية الاجتماعية</a>، قُوبلت بنص الوزارة في 16 ديسمبر 2026. قارن الناتج بحساب جهة العمل، واسأل الوزارة أو مختصًا قبل أي قرار. هذه الصفحة أداة حساب أُعدّت بمساعدة الذكاء الاصطناعي، وليست استشارة قانونية.</p>
-<h2>أسئلة شائعة</h2><h3 style="font-size:1rem;margin-bottom:0">كم مكافأة نهاية الخدمة بعد 5 سنوات؟</h3><p style="margin-top:4px">المكافأة الكاملة تساوي أجر شهرين ونصف. وعند الاستقالة بعد خمس سنوات تمامًا يُستحق ثلثها، وبعد تجاوز الخمس سنوات يُستحق الثلثان.</p><h3 style="font-size:1rem;margin-bottom:0">هل تُحسب على الراتب الأساسي فقط؟</h3><p style="margin-top:4px">النظام يقول الأجر الأخير، وليس الأساسي وحده. لذلك تُدخل البدلات المستحقة، ويجوز الاتفاق على استبعاد العمولات وما يشبهها (المادة 86).</p><h3 style="font-size:1rem;margin-bottom:0">هل يستحق المستقيل قبل سنتين مكافأة؟</h3><p style="margin-top:4px">لا، بحسب المادة 85، إلا إذا انطبقت حالة من المادة 81 (مثل إخلال صاحب العمل بالتزاماته الجوهرية) أو المادة 87 (مثل القوة القاهرة).</p>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كم مكافأة نهاية الخدمة بعد 5 سنوات؟", "acceptedAnswer": {"@type": "Answer", "text": "المكافأة الكاملة تساوي أجر شهرين ونصف. وعند الاستقالة بعد خمس سنوات تمامًا يُستحق ثلثها، وبعد تجاوز الخمس سنوات يُستحق الثلثان."}}, {"@type": "Question", "name": "هل تُحسب على الراتب الأساسي فقط؟", "acceptedAnswer": {"@type": "Answer", "text": "النظام يقول الأجر الأخير، وليس الأساسي وحده. لذلك تُدخل البدلات المستحقة، ويجوز الاتفاق على استبعاد العمولات وما يشبهها (المادة 86)."}}, {"@type": "Question", "name": "هل يستحق المستقيل قبل سنتين مكافأة؟", "acceptedAnswer": {"@type": "Answer", "text": "لا، بحسب المادة 85، إلا إذا انطبقت حالة من المادة 81 (مثل إخلال صاحب العمل بالتزاماته الجوهرية) أو المادة 87 (مثل القوة القاهرة)."}}]}</script>
-<footer>الحساب يجري في متصفحك؛ لا نحفظ الأرقام التي تكتبها ولا نرسلها. أدوات مجانية من Quietmerge. <a href="index.html">الرئيسية</a></footer>
-</main>
-<script>function f(n){return isFinite(n)?n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'—'}function v(id){return parseFloat(document.getElementById(id).value)||0}function s(id,t){document.getElementById(id).textContent=t}function full(w,t){return w/2*Math.min(t,5)+w*Math.max(t-5,0)}
-function calc(){var w=Math.max(v('w'),0),t=Math.max(v('y'),0)+Math.max(v('mo'),0)/12+Math.max(v('dd'),0)/365,k=document.getElementById('k').value,F=full(w,t),r=1,l='كاملة';
-if(k=='a80'){r=0;l='لا شيء'}else if(k=='res'){if(t<2){r=0;l='لا شيء (أقل من سنتين)'}else if(t<=5){r=1/3;l='الثلث'}else if(t<10){r=2/3;l='الثلثان'}}
-s('o1',f(F));s('o2',l);s('o3',f(F*r));var n=k!='res'||t>=10?null:t<2?[2,1/3,'لو استقلت عند إتمام سنتين']:t<=5?[5,2/3,'لو استقلت بعد تجاوز خمس سنوات بقليل']:[10,1,'لو استقلت عند إتمام عشر سنوات'];
-document.getElementById('nx').style.display=n?'':'none';if(n){s('o4',n[2]+' (بالأجر نفسه)');s('o5',f(full(w,n[0])*n[1]))}
-var bad=v('mo')>11||v('dd')>30||v('mo')<0||v('dd')<0||v('y')<0;if(bad){['o1','o2','o3','o5'].forEach(function(i){s(i,'—')})}s('w1',bad?'اكتب الأشهر من 0 إلى 11 والأيام من 0 إلى 30.':'')}
-['w','y','mo','dd','k'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc();</script>
-</body></html>
+<body><p>انتقلت هذه الصفحة إلى <a href="https://quietmerge.netlify.app/samples/end-of-service-calculator-ar">https://quietmerge.netlify.app/samples/end-of-service-calculator-ar</a></p></body>
+</html>
